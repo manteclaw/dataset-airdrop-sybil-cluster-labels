@@ -1,0 +1,64 @@
+{
+  "manifest_version": "1.0",
+  "slug": "airdrop-sybil-cluster-labels",
+  "title": "Synthetic Airdrop Sybil Cluster Labels Dataset",
+  "dataset_version": "1.0.0",
+  "generated_date": "2026-12-27",
+  "supersedes": null,
+  "data_kind": "simulated",
+  "synthetic": true,
+  "generator": {
+    "script": "../generate.py",
+    "seed": 202612273,
+    "formulas": "README.md (Generator section)",
+    "reproducible": true
+  },
+  "rows": {
+    "full": 2000,
+    "sample": 25
+  },
+  "schema": [
+    "id",
+    "cluster_size",
+    "wallet_age_days_median",
+    "funding_source_shared_pct",
+    "tx_timing_correlation",
+    "bridge_pattern_similarity",
+    "sybil_score",
+    "sybil_label",
+    "synthetic"
+  ],
+  "exclusions": [
+    "no real wallets, airdrops, or users",
+    "no personal data",
+    "no observed on-chain data \u2014 all values modeled"
+  ],
+  "files": [
+    {
+      "path": "airdrop-sybil-cluster-labels.csv",
+      "sha256": "e5cd1b1e1bc413eaac2ce757e6743ab817093026819cd921af3ef80cb2b20a30",
+      "bytes": 108898
+    },
+    {
+      "path": "airdrop-sybil-cluster-labels.json",
+      "sha256": "055eebfefc504c5466974321e9f98a40ef91ff73cbb7a74ba647b1ce6ee824fa",
+      "bytes": 524753
+    },
+    {
+      "path": "sample/airdrop-sybil-cluster-labels-sample.csv",
+      "sha256": "b074376d76d099e2e13c25fc59d037b40cef03fcd88c871b1a8ec15680e47746",
+      "bytes": 1490
+    },
+    {
+      "path": "sample/airdrop-sybil-cluster-labels-sample.json",
+      "sha256": "430a77eb28c8d12f2aa8f48f5d25a6d1d987440fc01da1e97bc86635c184f68a",
+      "bytes": 6545
+    },
+    {
+      "path": "README.md",
+      "sha256": "9befae0ba7d546c3bd65a26fdb44ac9b608ed79fab12369ba80adcd4f7c13eb9",
+      "bytes": 2274
+    }
+  ],
+  "honesty": "Simulated/modeled data from the seeded generator above; not observations of any real market, wallet, or user."
+}
